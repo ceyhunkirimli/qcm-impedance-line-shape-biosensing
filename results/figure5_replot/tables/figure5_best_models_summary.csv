@@ -1,0 +1,11 @@
+protocol,model,best_k_by_r2,best_r2_mean,rmse_at_best_r2,mae_at_best_r2,best_params
+Corrected shuffled 5-fold CV,Lasso,30,0.9219730802155734,0.19687008414129614,0.16406566218836435,"{""model__alpha"": 0.016681005372000592}"
+Corrected shuffled 5-fold CV,Elastic Net,30,0.9207208625967223,0.19845828157145856,0.16625533944899293,"{""model__alpha"": 0.03162277660168379, ""model__l1_ratio"": 0.5}"
+Corrected shuffled 5-fold CV,SVR,3,0.9366341341249245,0.17652338263855452,0.13737763091639973,fixed
+Corrected shuffled 5-fold CV,Random Forest,29,0.9466956709489631,0.16262206152000486,0.13299714322799766,fixed
+Corrected shuffled 5-fold CV,Gradient Boosting,27,0.9471360048744517,0.16189819328826346,0.12871119182812865,fixed
+Blocked / cycle-hold-out validation,Lasso,10,0.5385522264168005,0.3736399119428508,0.3254405862552288,"{""model__alpha"": 0.0001}"
+Blocked / cycle-hold-out validation,Elastic Net,12,0.554821863741059,0.4086442990396395,0.3566728841990262,"{""model__alpha"": 0.1, ""model__l1_ratio"": 0.9}"
+Blocked / cycle-hold-out validation,SVR,11,0.8074503486065684,0.2629627928279287,0.21838879891806548,fixed
+Blocked / cycle-hold-out validation,Random Forest,11,0.8247412781503505,0.25963873377330815,0.21647175596513205,fixed
+Blocked / cycle-hold-out validation,Gradient Boosting,7,0.7915980422981556,0.2759911553514997,0.22878752261769278,fixed

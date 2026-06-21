@@ -1,0 +1,12 @@
+Data: C:\Users\ceyhu\Downloads\qcm_line_shape_RIE_package_v3\data\processed\line_shape_ready_corrected_legacy_consensus.csv
+Target: Concentration
+Rows: 647
+Feature count after excluding metadata: 52
+Excluded metadata: source_row
+Ranking file: C:\Users\ceyhu\Downloads\qcm_line_shape_RIE_package_v3\results\tables\mrmr_mid_scores_corrected.csv
+Max k: 30
+Inferred temporal blocks: 7
+Models: Lasso, Elastic Net, SVR, Random Forest, Gradient Boosting
+Protocol 1: corrected shuffled 5-fold CV using the corrected feature table.
+Protocol 2: blocked / cycle-hold-out validation using 7 contiguous row-order blocks.
+For grid-search models, the plotted point is the CV mean at the hyperparameter set minimizing RMSE.
